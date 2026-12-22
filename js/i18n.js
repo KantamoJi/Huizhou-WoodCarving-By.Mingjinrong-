@@ -29,7 +29,7 @@
     '观察凤凰的羽毛与周围花纹。': ['观察凤凰的羽毛与周围花纹。','สังเกตขนของฟีนิกซ์และลวดลายโดยรอบ','Observe the phoenix feathers and surrounding patterns.'],
     '下一次看到老房子，记得抬头。': ['下一次看到老房子，记得抬头。','ครั้งหน้าที่เห็นบ้านเก่า อย่าลืมเงยหน้ามองรายละเอียด','Next time you see an old house, remember to look up.'],
     '本网站由明金荣制作': ['本网站由明金荣制作','เว็บไซต์นี้จัดทำโดย หมิงจินหรง','Website created by Ming Jinrong'],
-    '从一刀一凿开始，走进徽州传统木雕': ['从一刀一凿开始，走进徽州传统木雕','เริ่มจากรอยสิ่วและค้อน ก้าวเข้าสู่โลกของงานแกะสลักไม้传统แห่งฮุยโจว','Begin with each chisel stroke and enter the world of traditional Huizhou woodcarving'],
+    '从一刀一凿开始，走进徽州传统木雕': ['从一刀一凿开始，走进徽州传统木雕','เริ่มจากรอยสิ่วและค้อน ก้าวเข้าสู่โลกของงานแกะสลักไม้แห่งฮุยโจว','Begin with each chisel stroke and enter the world of traditional Huizhou woodcarving'],
     '的历史、工艺、纹样与传承。': ['的历史、工艺、纹样与传承。','สำรวจประวัติศาสตร์ งานช่าง ลวดลาย และการสืบทอด','Explore its history, craftsmanship, motifs and heritage.'],
     '一座建筑里的': ['一座建筑里的','ภายในสถาปัตยกรรมหนึ่งหลัง','Inside a Building'], '雕刻美术馆': ['雕刻美术馆','พิพิธภัณฑ์ศิลปะการแกะสลัก','A Gallery of Carving Art'],
     '三条参观路线': ['三条参观路线','เส้นทางเข้าชม 3 รูปแบบ','Three Exhibition Routes'], '看历史': ['看历史','ประวัติศาสตร์','Explore History'],
