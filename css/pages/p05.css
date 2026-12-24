@@ -1,0 +1,6 @@
+/* Page 05 — 材料与工具 */
+.im.framed::after{content:"";position:absolute;inset:0;border:2px solid #2147D9;pointer-events:none}
+.hot:hover,.hot:focus-visible,.hot.is-active{text-decoration:underline;text-underline-offset:.28em;text-decoration-thickness:2px}
+.q{transition:opacity .2s}
+.q.is-active h3{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:3px}
+.q.is-active{opacity:1}
